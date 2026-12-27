@@ -1,0 +1,6 @@
+/runs/
+*.log
+*.mat
+*.asv
+.DS_Store
+__pycache__/
